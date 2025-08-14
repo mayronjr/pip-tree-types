@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tree_types"
-version = "0.2.0"
+version = "0.2.1"
 description = "A Class that computes the types of elements in a Object"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -12,7 +12,7 @@ license = "MIT"
 authors = [
     { name = "Mayron Moura Soares Junior", email = "mayronjunior5@gmail.com" }
 ]
-urls = { Homepage = "https://github.com/mayronjr/tree-types" }
+urls = { Homepage = "https://github.com/mayronjr/pip-tree-types" }
 dependencies = []
 
 classifiers = [
