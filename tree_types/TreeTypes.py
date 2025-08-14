@@ -34,12 +34,15 @@ class TreeTypes:
             text = f"{self.type}"
             for key, value in self.children:
                 text += '\n' + '    '*(ident+1) + f"key({key}) <> value"
-                if value and not value.type in ('list', 'set'):
+                if value and not value.type in ('list', 'set', 'dict'):
                     text += f"({value.__str__(ident+1)})"
                 elif value:
                     text += f" -> {value.__str__(ident+1)}"
             return text
-        return f"'{self.obj_to_analyse}' -> {self.type}"
+        if self.type in ['DataFrame', 'Serie']:
+            return f"PRINTABLE_NOT_FORMATED -> {self.type}"
+        text = str(self.obj_to_analyse)
+        return f"'{text[:min(len(text), 100)]}' -> {self.type}"
     
     def as_type(self):
         type_text = f"{self.type}"
