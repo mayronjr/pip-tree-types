@@ -14,14 +14,14 @@ setup(
     packages=find_packages(),
     install_requires=[],
     entry_points={},
-    # python_requires=">=3.9",
-    # classifiers=[
-    #     "Programming Language :: Python :: 3.9",
-    #     "Programming Language :: Python :: 3.10",
-    #     "Programming Language :: Python :: 3.11",
-    #     "Programming Language :: Python :: 3.12",
-    #     "Programming Language :: Python :: 3.13",
-    #     "License :: OSI Approved :: MIT License",  # or other license
-    #     "Operating System :: OS Independent",
-    # ],
+    python_requires=">=3.9",
+    classifiers=[
+        "Programming Language :: Python :: 3.9",
+        "Programming Language :: Python :: 3.10",
+        "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
+        "License :: OSI Approved :: MIT License",  # or other license
+        "Operating System :: OS Independent",
+    ],
 )
