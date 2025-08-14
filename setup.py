@@ -3,7 +3,7 @@ from setuptools import setup, find_packages
 
 setup(
     name="tree_types",
-    version="0.1.0",
+    version="0.2.0",
     author="Mayron Moura Soares Junior",
     license="MIT",
     author_email="mayronjunior5@gmail.com",
